@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Viren Games</title>
+</head>
+<body>
+    <h1>🎮 Welcome to Viren Games</h1>
+    <p>Play free online games!</p>
+
+    <button onclick="alert('Game Coming Soon!')">
+        Play Game
+    </button>
+</body>
+</html>
